@@ -3,9 +3,9 @@ The goal of this use case is for the player to interact with the game. This use 
 # 2.	Included Use Cases
 N/A
 # 3.	Preconditions
-Modern Browser (Google Chrome, Mozilla Firefox)
-Character must be created
-Player must have entered the game
+Modern Browser (Google Chrome, Mozilla Firefox)  
+Character must be created  
+Player must have entered the game  
 # 4.	Flow of Events
 ### 4.1	Basic Flow – The player manipulates the character to perform various actions.
 1.	This use case begins when the player provides input to the system.
