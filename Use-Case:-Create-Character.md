@@ -1,4 +1,4 @@
-# 1.1	Brief Description
+# 1.	Brief Description
 The goal of this use case is to allow the Player to create a character prior to entering the game. Creating a character consists of creating a unique name.
 # 2.	Included Use Cases
 N/A
