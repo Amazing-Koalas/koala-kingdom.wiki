@@ -3,8 +3,9 @@ The goal of this use case is to allow a game administrator to read the system lo
 # 2.	Included Use Cases
 N/A
 # 3.	Preconditions
-Modern Browser (Google Chrome, Mozilla Firefox)
-Must be a game administrator and have the right permissions.
+Modern Browser (Google Chrome, Mozilla Firefox)  
+Must be a game administrator  
+Must have the right permissions.
 # 4.	Flow of Events
 ## 4.1	Basic Flow – The game administrator will be able to read the system logs.
 1.	This use case begins when a game administrator enters the read system logs command.
