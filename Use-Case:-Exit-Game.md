@@ -3,8 +3,9 @@ The goal of this use case is to exit the player’s character from the game. Exi
 # 2.	Included Use Cases
 N/A
 # 3.	Preconditions
-Modern Browser (Google Chrome, Mozilla Firefox)
-Player’s character must be created and have entered the game
+Modern Browser (Google Chrome, Mozilla Firefox)  
+Player’s character must be created  
+Player must have entered the game  
 # 4.	Flow of Events
 ## 4.1	Basic Flow – The player will be exited from the game and presented the home screen.
 1.	This use case begins when the player stops playing the game and selects Exit Game.
