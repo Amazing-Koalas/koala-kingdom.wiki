@@ -31,3 +31,13 @@ N/A
 # 8.	Out of Scope (Future Functionality)
 Selecting a character build (currently only one character build is under development)
 Customize Character Build (colors, accessories, hair)
+
+***
+
+# Appendix A
+
+| Field Name           | Description                                    | Type             | Req’d | Valid Values                       | Edits/Notes                                           |
+|----------------------|------------------------------------------------|------------------|-------|------------------------------------|-------------------------------------------------------|
+| Character Type       | Characters have different builds and abilities | Character Build  | Y     | Base model, Warrior, Gatherer      | First you must select what type of character you want |
+| Character Name       | Name your character for the session            | Text, Numeric    | Y     | 1-16 Characters and Numbers        | You name yourself for the session                     |
+| Character Appearance | Choose the attire of your character            | Character Visual | Y     | Assortment of items based on build | Pick the attire available based on character type     |
