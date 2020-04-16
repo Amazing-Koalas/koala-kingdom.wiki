@@ -23,9 +23,5 @@ a)	The game session will begin and players can play the game.
 ***
 
 # Appendix A – Data Definition for Start Game
-
-Game map (map): The total space available to the player during the course of playing the game.  
-Spawn: The creation or appearance of a player, in the game.  
-Player Character (character): a character in the game that is controlled by a player/user.  
-Player: Synonymous with user.  
+ 
 
