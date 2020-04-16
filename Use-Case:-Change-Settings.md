@@ -3,7 +3,7 @@ The goal of this use case is to allow the player to customize aspects of the set
 # 2.	Included Use Cases
 N/A
 # 3.	Preconditions
-Modern Browser (Google Chrome, Mozilla Firefox)
+
 # 4.	Flow of Events
 ## 4.1	Basic Flow – The settings will be altered to the player’s preferences.
 1.	This use case begins when the player selects Settings.
