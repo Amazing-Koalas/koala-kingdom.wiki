@@ -32,3 +32,7 @@ Additional controls can be added in the future.
   
 # Appendix A – Data Definition for Play Game
 
+| Field Name | Description| Type| Req’d | Valid Values | Edit/Notes|
+|------------|---|----------------|-------|--------------|----------------|
+| character  | object that the player manipulates to play the game    | Game Component | Y     | Base Model   |                                                                         |
+| input      | Whatever the player inputs to manipulate the character | keyboard       | Y     | KeyCodes     | valid input is held in keyCodes: currently-up, down, left, right, space |
