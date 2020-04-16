@@ -24,5 +24,5 @@ Each game session will last 60 minutes, for the players to see how advanced they
 
 ***
 
-Appendix A – Data Definition for Stop Game
+# Appendix A – Data Definition for Stop Game
 
