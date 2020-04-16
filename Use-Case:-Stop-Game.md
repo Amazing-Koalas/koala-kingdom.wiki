@@ -26,6 +26,3 @@ Each game session will last 60 minutes, for the players to see how advanced they
 
 Appendix A – Data Definition for Stop Game
 
-Player Character (character): a character in the game that is controlled by a player/user.  
-Player: Synonymous with user.
-
