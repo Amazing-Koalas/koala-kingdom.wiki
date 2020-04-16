@@ -32,5 +32,3 @@ Additional controls can be added in the future.
   
 # Appendix A – Data Definition for Play Game
 
-Player Character (character): a character in the game that is controlled by a player/user.  
-Player: Synonymous with user.
