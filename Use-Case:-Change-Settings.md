@@ -31,20 +31,3 @@ a)	The player’s settings are now altered and saved to their preferences.
 
 # Appendix A – Data Definition for Change Settings
  
-Player: Synonymous with user.  
-Various Settings:
-1.	Change Controls  
-    -	Movement (Forward, back, left, right)  
-    -	Attack  
-    -	Gather  
-    -	Build  
-2.	Audio  
-    -	Enable/Disable
-3.	Volume  
-    -	Volume Slider Control
-
-
-
-
-	
-
