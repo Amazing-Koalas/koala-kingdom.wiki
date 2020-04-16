@@ -3,7 +3,6 @@ The goal of this use case is to allow a game administrator to read the system lo
 # 2.	Included Use Cases
 N/A
 # 3.	Preconditions
-Modern Browser (Google Chrome, Mozilla Firefox)  
 Must be a game administrator  
 Must have the right permissions.
 # 4.	Flow of Events
