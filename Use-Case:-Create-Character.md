@@ -35,6 +35,7 @@ Customize Character Build (colors, accessories, hair)
 ***
 
 # Appendix A
+#### Data Definitions
 
 | Field Name           | Description                                    | Type             | Req’d | Valid Values                       | Edits/Notes                                           |
 |----------------------|------------------------------------------------|------------------|-------|------------------------------------|-------------------------------------------------------|
