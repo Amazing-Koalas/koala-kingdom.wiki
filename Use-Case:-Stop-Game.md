@@ -3,7 +3,6 @@ The goal of this use case is to stop a game session. This use case consists of r
 # 2.	Included Use Cases
 N/A
 # 3.	Preconditions
-Modern Browser (Google Chrome, Mozilla Firefox)
 The game must be running.
 # 4.	Flow of Events
 ## 4.1	Basic Flow – The game session will come to an end.
