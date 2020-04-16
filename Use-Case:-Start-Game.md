@@ -3,7 +3,7 @@ The goal of this use case is to start a game session. This use case consists of 
 # 2.	Included Use Cases
 N/A
 # 3.	Preconditions
-Modern Browser (Google Chrome, Mozilla Firefox)
+N/A
 # 4.	Flow of Events
 ## 4.1	Basic Flow – The game session will be started.
 1.	This use case begins when the start game script is executed.
