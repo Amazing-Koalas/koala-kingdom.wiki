@@ -3,7 +3,7 @@ The goal of this use case is to allow the Player to create a character prior to 
 # 2.	Included Use Cases
 N/A
 # 3.	Preconditions
-Modern Browser (Google Chrome, Mozilla Firefox)
+
 # 4.	Flow of Events
 ### 4.1	Basic Flow – A character is created for the player to play with in the game.
  1.	This use case begins when the player selects Create Character.
