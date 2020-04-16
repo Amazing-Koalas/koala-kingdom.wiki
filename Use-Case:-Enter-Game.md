@@ -24,3 +24,11 @@ b)	The user can now play the game.
 
 # 8.	Out of Scope (Future Functionality)
 
+***
+# Appendix A
+#### Data Definitions
+| Field Name         | Description                              | Type            | Req’d | Valid Values                        | Edit/Notes                                                                           |
+|--------------------|------------------------------------------|-----------------|-------|-------------------------------------|--------------------------------------------------------------------------------------|
+| Game Server        | Server at which the game is being hosted | Website         | Y     | jrickert.me                         | The server had to be in use where a game will be played                              |
+| Character Creation | Character to be used in the game         | Character Build | Y     | Base model, Warrior or Gatherer     | Character that will enter the game                                                   |
+| Start Game         | The user has now entered the game        | N/A             | Y     | Created character and pressed start | This will be where a user will create a character and agrees to begin their session. |
