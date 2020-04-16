@@ -3,7 +3,7 @@ The goal of this use case is to enter the player into a game. Entering a game co
 # 2.	Included Use Cases
 N/A
 # 3.	Preconditions
-Modern Browser (Google Chrome, Mozilla Firefox)
+
 Player character must be created
 # 4.	Flow of Events
 ### 4.1	Basic Flow – The player's character is spawned on the world map, thereby entering the player into the game.
